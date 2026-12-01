@@ -1,1 +1,37 @@
-   <!-- Write your code here -->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        align-items: flex-start;
+      }
+      #box {
+        background-color: rgba(110, 217, 250, 0.767);
+        width: 300px;
+        height: 150px;
+        text-align: center;
+        justify-content: center;
+      }
+      .pox {
+        opacity: 0%;
+      }
+    </style>
+  </head>
+  <body>
+    <button id="test">Toggle menu</button>
+    <p id="box">this is menu content.</p>
+    <script>
+      let btn = document.getElementById("test");
+      let box = document.getElementById("box");
+
+      btn.addEventListener("click", () => {
+        box.classList.toggle("pox");
+      });
+    </script>
+  </body>
+</html>
