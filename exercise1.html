@@ -1,1 +1,37 @@
-        <!-- Write your code here -->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .spin {
+        animation: rotate 1s infinite linear;
+      }
+      #test {
+        width: 120px;
+      }
+      @keyframes rotate {
+        from {
+          transform: rotate(0deg);
+        }
+        to {
+          transform: rotate(360deg);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <p id="test">Double click me</p>
+    <script>
+      let test = document.getElementById("test");
+      test.addEventListener("dblclick", () => {
+        test.classList.toggle("spin");
+      });
+    </script>
+  </body>
+</html>
