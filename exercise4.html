@@ -1,1 +1,56 @@
-  <!-- Write your code here -->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <style>
+      body {
+        font-family: Georgia, serif;
+        padding: 20px;
+      }
+
+      .container {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+      }
+
+      #likeBtn {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 12px 24px;
+        font-size: 24px;
+        background-color: white;
+        border: 1px solid;
+        border-color: gray;
+        border-radius: 3px;
+      }
+
+      #likeBtn:hover {
+        background-color: white;
+      }
+
+      #likeCount {
+        font-size: 26px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <button id="likeBtn">❤️ Like</button>
+      <span id="likeCount">0</span>
+    </div>
+
+    <script>
+      const likeBtn = document.getElementById("likeBtn");
+      const likeCount = document.getElementById("likeCount");
+
+      let count = 0;
+
+      likeBtn.addEventListener("click", function () {
+        count++;
+        likeCount.textContent = count;
+      });
+    </script>
+  </body>
+</html>
